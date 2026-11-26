@@ -1,66 +1,190 @@
+ <div align="center">
+  <img src="assets/profile-header.png"
+       width="100%"
+       alt="Marco Aguiar — Cloud Systems & Engineering"/>
+</div>
+
+<br/>
 
 <div align="center">
 
-# Marco Aguiar
+*Building practical technology solutions through cloud infrastructure, software and creative experimentation.*
 
-**Cloud Engineering · Software Development · Automation**
+<br/>
 
-Building, experimenting and learning through practical projects.
+`AWS` &nbsp; `PYTHON` &nbsp; `LINUX` &nbsp; `TERRAFORM` &nbsp; `GIT`
+
+<br/>
+
+<a href="#selected-work">PROJECTS</a>
+&nbsp; · &nbsp;
+<a href="#technical-landscape">TECH STACK</a>
+&nbsp; · &nbsp;
+<a href="#current-focus">CURRENT FOCUS</a>
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+## 01 / ABOUT
+
+I'm Marco, an aspiring cloud engineer based in London, developing practical experience in cloud computing, infrastructure and automation.
+
+My route into technology has been driven by curiosity, experimentation and a willingness to learn new disciplines.
+
+Currently studying cloud computing and AI through AWS re/Start, while building projects that bring together cloud services, Linux, Python and web technologies.
+
+I'm particularly interested in how infrastructure, automation and security come together to create reliable digital systems.
+
+</td>
+<td width="38%" valign="top">
+
+## 02 / PROFILE
+
+**LOCATION**
 
 London, United Kingdom
 
-</div>
+**DOMAIN**
+
+Cloud & DevOps
+
+**CORE INTERESTS**
+
+- Cloud architecture
+- Infrastructure engineering
+- Automation
+- Security
+- Digital platforms
+
+**APPROACH**
+
+Learn. Build. Test. Improve.
+
+</td>
+</tr>
+</table>
 
 ---
 
-<h2>01 / About</h2>
+<a id="selected-work"></a>
 
-I'm developing my skills across cloud engineering, software development and automation, with a particular interest in how technology can be used to build practical, reliable solutions.
+## 03 / SELECTED WORK
 
-My approach is driven by curiosity, continuous learning and hands-on experimentation. I enjoy taking an idea from its initial concept through to a working project, exploring the technologies and systems that make it possible.
+*Practical projects, experiments and systems in development.*
 
-<h2>02 / Areas of Focus</h2>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Area | Current interests |
+### 01 — MARA Photography
+
+**Cloud-hosted photography platform**
+
+A personal photography platform combining editorial web design with AWS infrastructure and serverless functionality.
+
+**Infrastructure & tools**
+
+`S3` `CloudFront` `Route 53` `API Gateway` `Lambda` `SES`
+
+[Explore repository →](https://github.com/Maradubu/photography-portfolio-aws)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 — Maria Dulce Reis Archive
+
+**Bilingual digital literary archive**
+
+A publishing and archival platform designed to preserve and present Portuguese and English literary work.
+
+**Development focus**
+
+`HTML` `CSS` `JavaScript` `Git`
+
+[Explore repository →](https://github.com/Maradubu/maria-dulce-reis-literary-archive)
+
+</td>
+</tr>
+</table>
+
+---
+
+<a id="technical-landscape"></a>
+
+## 04 / TECHNICAL LANDSCAPE
+
+*Technologies and disciplines I'm developing through practical work and experimentation.*
+
+| Discipline | Technologies |
 |:--|:--|
-| **Cloud & Infrastructure** | AWS, cloud architecture, networking |
-| **Software Development** | Python, programming fundamentals |
-| **Automation & DevOps** | Linux, Git, CI/CD, Terraform |
-| **Web Development** | HTML, CSS, JavaScript |
+| **Cloud infrastructure** | AWS · EC2 · S3 · VPC · IAM · RDS · Lambda |
+| **Networking** | TCP/IP · DNS · SSH · Subnetting · HTTP/S |
+| **Systems** | Linux · Bash · Apache |
+| **Programming** | Python · SQL · JavaScript |
+| **Infrastructure as Code** | Terraform · AWS CLI |
+| **Version control** | Git · GitHub |
 
-<h2>03 / Selected Projects</h2>
+---
 
-**MARA Photography**
+<a id="current-focus"></a>
 
-A photography portfolio project exploring web development, cloud infrastructure and the foundations of an online platform.
+## 05 / CURRENT FOCUS
 
-[View repository →](https://github.com/Maradubu/photography-portfolio-aws)
+*Areas I'm currently exploring and developing.*
 
-**Maria Dulce Reis — Literary Archive**
+<details>
+<summary><strong>Cloud architecture & engineering</strong></summary>
 
-A bilingual literary archive showcasing Portuguese and English writing, combining web development with a personal creative project.
+- AWS architecture and infrastructure design
+- VPC networking and security
+- CloudWatch monitoring and observability
+- Storage, databases and migration strategies
 
-[View repository →](https://github.com/Maradubu/maria-dulce-reis-literary-archive)
+</details>
 
-<h2>04 / Currently Exploring</h2>
+<details>
+<summary><strong>Automation & DevOps</strong></summary>
 
-- AWS cloud services and architecture
-- Python programming and scripting
-- Linux administration and networking
-- Infrastructure as Code with Terraform
-- Automation and CI/CD workflows
+- Python and AWS Boto3
+- Terraform and Infrastructure as Code
+- GitHub Actions and CI/CD
+- Serverless automation
 
-<h2>05 / Beyond Technology</h2>
+</details>
 
-Photography, electronic music, sound design and creative experimentation.
+<details>
+<summary><strong>Security & reliability</strong></summary>
 
-I believe some of the most interesting ideas emerge when different disciplines meet.
+- IAM and least-privilege access
+- Network security
+- Logging and monitoring
+- Backup and recovery strategies
+
+</details>
+
+---
+
+## 06 / BEYOND THE TERMINAL
+
+Technology isn't my only interest.
+
+Photography, electronic music, sound design and creative experimentation have always influenced how I approach digital projects.
+
+I enjoy working at the intersection of technical systems and creative expression — building things that are not only functional, but thoughtfully designed.
 
 ---
 
 <div align="center">
 
-*Always learning. Always building.*
+### BUILDING TOWARDS WHAT'S NEXT.
+
+*Exploring cloud engineering, independent projects and the possibilities of technology.*
+
+**London · United Kingdom**
 
 </div>
-
